@@ -1,5 +1,3 @@
-# Project Summary
-
 ## Purpose
 We have developed a system to detect motorists and cyclists on the road. Using video recordings, the system flags a cyclist or motorcyclist using the YOLO algorithm and alerts drivers to their presence. The system marks the detected objects, displays the overtaking status (side frame), and warns of danger if the object gets too close (front and rear frame). The users of this application will be car drivers.
 
