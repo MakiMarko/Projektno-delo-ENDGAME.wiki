@@ -4,12 +4,12 @@ Welcome to the Cyclist and Motorist Detection System documentation. This applica
 
 ## Installation
 ### Clone the repository
-git clone https://github.com/MakiMarko/Projektno-delo-ENDGAME.git
+`git clone https://github.com/MakiMarko/Projektno-delo-ENDGAME.git`
 
 cd Projektno-delo-ENDGAME
 
 ### Install the required packages
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 ### Download the YOLO model
 Place the yolov8n.pt model file in the project directory.
