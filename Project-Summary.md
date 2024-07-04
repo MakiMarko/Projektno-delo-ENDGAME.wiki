@@ -24,3 +24,5 @@ Python environment with required libraries (Tkinter, cv2, PIL, ultralytics, pyga
 YOLO model file (yolov8n.pt). Sound effect files for alerts.
 
 ## Key use cases
+### What the user wants to do 
+The user 
