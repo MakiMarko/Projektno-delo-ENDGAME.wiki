@@ -12,7 +12,7 @@ Welcome to the Cyclist and Motorist Detection System documentation. This applica
 `pip install -r requirements.txt`
 
 ### 3. Download the YOLO model
-Place the yolov8n.pt model file in the project directory.
+Place the `yolov8n.pt` model file in the project directory.
 
 # Usage
 ### 1. Run the Application
