@@ -12,7 +12,7 @@ In the case of an accident cyclists and moto riders are in even greater danger t
 The fifth way of usage is mostly for pro cyclists like Primož Roglič and Tadej Pogačar, when they train their team can successfully drive in front of them providing leeward from a safe distance, they can also measure other things with their devices(speed, heartbeat, etc.).  
 
 ## Steps of execution
-Currently, the system operates in a manual mode. Users initiate the program through an Integrated Development Environment (IDE). Upon launch, a graphical user interface (GUI) welcomes users, offering options to select three specific video feeds—corresponding to the front, right, and rear-mounted cameras on the vehicle. These videos are crucial for the detection of cyclists and motor riders.
+Currently, the system operates in a manual mode. Users initiate the program through an Integrated Development Environment (IDE). Upon launch, a graphical user interface (GUI) welcomes users, offering options to select three specific video feeds—corresponding to the front, right, and rear-mounted cameras on the vehicle. These videos are crucial for the detection of cyclists and motorriders.
 
 The GUI is equipped with a straightforward play/pause button. Users can choose the videos they wish to monitor and simply press 'play' to start the synchronized playback of the selected feeds. During playback, object detection is prominently displayed within the video frames, complete with lines demarcating the danger zones. It is essential to ensure that the sound is enabled, as this allows the audio alerts to signal when an object enters a danger zone, enhancing situational awareness and safety.
 
@@ -21,4 +21,10 @@ To halt the video playback, users need only press the play/pause button once mor
 Looking ahead, the system is slated for significant updates that will transition its functionality from manual to automatic. Future iterations will enable real-time video streaming directly from the cameras mounted on the vehicle. This will allow for the immediate and on-the-spot detection of surrounding objects, providing real-time feedback to the driver. These enhancements will fully realize the benefits previously outlined in the upper section of this document, describing what the user aims to achieve with this technology. These updates are designed to leverage the full potential of real-time data processing, thus significantly boosting the utility and effectiveness of the system in promoting road safety.
 
 ## Result
-   
+Based on the current functionality and anticipated updates of the system, the results or benefits that users derive from this cyclist and motorbike detection system can be articulated as follows:
+
+Increased Safety: The primary benefit is the marked improvement in road safety. By using real-time video feeds from strategically placed cameras around the vehicle, the system can detect cyclists and motorbike riders in "danger zones". This is crucial in preventing potential crashes. 
+
+Enhanced Situational Awareness: The system enhances the driver's awareness of their immediate surroundings by visually and audibly alerting them to the presence of cyclists and motorriders. This is particularly useful in complex driving environments where the driver’s direct line of sight might not be as good as it should be. Or like in many cases the driver can be tired from a long ride and his judgment and attention are not sharp.   
+
+Improved User Interaction: The GUI provides a user-friendly interface, making it accessible for drivers to operate the system efficiently. This feature will be updated in the future with Real-Time Feedback and Proactive Responses. With the upcoming transition to automatic functionality and real-time video streaming, the system will offer immediate feedback on the detection of objects.
