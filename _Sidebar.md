@@ -10,7 +10,7 @@
   * [System Requirements](Project-Summary#System-Requirements)
   * [Operating System](Project-Summary#operating-system)
   * [Hardware Requirements](Project-Summary#Hardware-Requirements)
-    * [CPU](Project-Summary#Processor-(CPU))
+    * [CPU](Project-Summary#Processor-cpu)
     * [RAM](Project-Summary#Hardware-Requirements)
     * [GPU](Project-Summary#Hardware-Requirements)
 
