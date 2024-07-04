@@ -25,5 +25,5 @@ Provides a user-friendly interface for loading videos and displaying detection r
 Python 3.8 or newer.
 Python environment with required libraries (Tkinter, cv2, PIL, ultralytics, pygame).
 YOLO model file (yolov8n.pt). Sound effect files for alerts.
-# Operation System
+## Operation System
 Windows 10 or newer.
