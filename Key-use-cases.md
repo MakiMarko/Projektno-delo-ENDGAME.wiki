@@ -1,5 +1,4 @@
-## Key use cases
-### What the user wants to do 
+## What the user wants to do 
 As said before the user wants to minimize the risk of an accident and enhance road safety. That being said the feature that gives this project its significance is the side camera detection. It tells the driver in which zone in the side view the detected object is.
 
 So one way the user can use this is when passing a cyclist, the system returns information that the cyclist has been passed successfully.
@@ -12,4 +11,4 @@ In the case of an accident cyclists and moto riders are in even greater danger t
 
 The fifth way of usage is mostly for pro cyclists like Primož Roglič and Tadej Pogačar, when they train their team can successfully drive in front of them providing leeward from a safe distance, they can also measure other things with their devices(speed, heartbeat, and so on ).  
 
-### Steps of execution
+## Steps of execution
