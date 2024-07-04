@@ -2,7 +2,7 @@
 
 Welcome to the Cyclist and Motorist Detection System documentation. This application uses the YOLO algorithm to detect cyclists and motorcyclists from video feeds, providing real-time alerts for car drivers.
 
-## Installation
+# Installation
 ### 1. Clone the repository
 `git clone https://github.com/MakiMarko/Projektno-delo-ENDGAME.git`
 
@@ -14,7 +14,7 @@ Welcome to the Cyclist and Motorist Detection System documentation. This applica
 ### 3. Download the YOLO model
 Place the yolov8n.pt model file in the project directory.
 
-## Usage
+# Usage
 ### 1. Run the Application
 `python main.py`
 
@@ -27,7 +27,7 @@ Click the "Start Videos" or the play button to process the loaded videos. The de
 ### 4. Pause/play videos
 Use the play/pause button to toggle the playback of the videos.
 
-## Detailed Description
+# Detailed Description
 ### Graphical User Interface (GUI)
 * The GUI is built using Tkinter and provides a straightforward way to load and process video files.
 * It displays the video frames, detection results, and status messages for each loaded video.
