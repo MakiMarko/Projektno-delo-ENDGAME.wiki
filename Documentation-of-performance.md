@@ -23,4 +23,5 @@ The processed data from the artificial intelligence model needs some sort of pla
 # System Software 2 
 The second task in system software was a bit more challenging. we were given example programs for consumers and clients which were then modified for our needs. After that, we composed all the data by using the Docker desktop. The sensed data was then visible with the Prometheus and Grafana dashboard. The matric values we were sending were CPU usage, memory usage, total biker frames, and total cyclist frames.
 ![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/image.png)
+![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/image2.png)
 
