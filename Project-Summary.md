@@ -27,7 +27,7 @@ Python environment with required libraries (Tkinter, cv2, PIL, ultralytics, pyga
 YOLO model file (yolov8n.pt). Sound effect files for alerts.
 
 ## Operation System
-Windows 10 or newer.
+Windows 10 (64-bit) or newer, macOS 10.15 (Catalina) or newer, or a recent Linux distribution (e.g., Ubuntu 20.04 LTS).
 
 ## Hardware Requirements
 ### Processor (CPU)
