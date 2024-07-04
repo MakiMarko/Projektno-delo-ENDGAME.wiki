@@ -10,6 +10,9 @@
   * [System Requirements](Project-Summary#System-Requirements)
   * [Operating System](Project-Summary#operating-system)
   * [Hardware Requirements](Project-Summary#Hardware-Requirements)
+    * [CPU](Project-Summary#Processor-(CPU))
+    * [RAM](Project-Summary#Hardware-Requirements)
+    * [GPU](Project-Summary#Hardware-Requirements)
 
 ## [Key Use Cases](Key-use-cases)
 * [User Requests](Key-use-cases#User-Requests)
