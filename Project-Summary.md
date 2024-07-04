@@ -21,6 +21,9 @@ Supports loading and processing multiple video files simultaneously.
 ### Graphical User Interface (GUI)
 Provides a user-friendly interface for loading videos and displaying detection results.
 
-### System Requirements
+## System Requirements
+Python 3.8 or newer.
 Python environment with required libraries (Tkinter, cv2, PIL, ultralytics, pygame).
 YOLO model file (yolov8n.pt). Sound effect files for alerts.
+# Operation System
+Windows 10 or newer.
