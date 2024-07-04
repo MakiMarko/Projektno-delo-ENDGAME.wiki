@@ -43,3 +43,10 @@ Use the play/pause button to toggle the playback of the videos.
 ### Sound Effects
 * Sound effects are played to alert drivers of potential dangers.
 * The sound effect file paths need to be specified correctly in the application code.
+
+# User Stories
+As a car driver, I want to see the overtaking situation so I can overtake a cyclist who appears in a blind spot more safely.
+
+As a driver, I want to be able to automatically detect less visible road users so that I can be alerted to their presence.
+
+As a driver, I want to receive audible warnings when a subject is too close to a car so that I can react in time to avoid dangerous situations.
