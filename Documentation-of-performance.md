@@ -21,6 +21,7 @@ This task was the upgrade from the previous version of object detection. The mai
 ## System software 1 
 The processed data from the artificial intelligence model needs some sort of platform so in the future, we will be able to send data to microchips and so on. The first step in ensuring this will work was the setup of the MQTT server, this was done by using OpenVPNConnect.
 ![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/4.png)
+![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/image3.png)
 
 
 ## System software 2 
