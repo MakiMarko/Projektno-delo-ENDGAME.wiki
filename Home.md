@@ -6,7 +6,7 @@ Welcome to the Cyclist and Motorist Detection System documentation. This applica
 ### Clone the repository
 `git clone https://github.com/MakiMarko/Projektno-delo-ENDGAME.git`
 
-cd Projektno-delo-ENDGAME
+`cd Projektno-delo-ENDGAME`
 
 ### Install the required packages
 `pip install -r requirements.txt`
