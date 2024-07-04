@@ -12,5 +12,8 @@
   * [Hardware Requirements](Project-Summary#Hardware-Requirements)
 
 ## [Key Use Cases](Key-use-cases)
+* [User Requests](Key-use-cases#User-Requests)
+* [Execution](Key-use-cases#Execution)
+* [Result](Key-use-cases#Result)
 
 ## [Documentation of Performance](Documentation-of-Performance)
