@@ -18,7 +18,7 @@ Alerts drivers of the presence and proximity of detected objects through visual 
 ### 3.Video Processing
 Supports loading and processing multiple video files simultaneously.
 
-
+![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/Screenshot%202024-07-04%20211647.png)
 
 ### 4. Graphical User Interface (GUI)
 Provides a user-friendly interface for loading videos and displaying detection results.
