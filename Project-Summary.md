@@ -12,6 +12,8 @@ The application processes video feeds to identify cyclists and motorcyclists. It
 ### 1. Detection and Classification
 The system uses YOLO to detect cyclists and motorcyclists in the video frames.
 
+![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/Screenshot%202024-07-04%20202040.png)
+
 ### 2. Real-Time Alerts
 Alerts drivers of the presence and proximity of detected objects through visual markers and sound effects.
 
