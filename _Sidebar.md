@@ -17,3 +17,4 @@
 * [Result](Key-use-cases#Result)
 
 ## [Documentation of Performance](Documentation-of-Performance)
+* [Signals and Pictures](Documentation-of-Performance#Signals-and-Pictures)
