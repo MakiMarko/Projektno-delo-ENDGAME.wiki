@@ -9,16 +9,16 @@ By providing timely and accurate information about nearby road users, the app wo
 The application processes video feeds to identify cyclists and motorcyclists. It leverages the YOLO (You Only Look Once) algorithm to detect and classify objects within the video frames. The detected objects are marked, and their positions are monitored to provide real-time alerts about potential dangers, such as overtaking status and proximity warnings.
 
 # Functional Requirements
-### Detection and Classification
+### 1. Detection and Classification
 The system uses YOLO to detect cyclists and motorcyclists in the video frames.
 
-### Real-Time Alerts
+### 2. Real-Time Alerts
 Alerts drivers of the presence and proximity of detected objects through visual markers and sound effects.
 
-### Video Processing
+### 3.Video Processing
 Supports loading and processing multiple video files simultaneously.
 
-### Graphical User Interface (GUI)
+### 4. Graphical User Interface (GUI)
 Provides a user-friendly interface for loading videos and displaying detection results.
 
 ## System Requirements
