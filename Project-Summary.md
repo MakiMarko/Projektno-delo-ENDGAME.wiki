@@ -30,3 +30,17 @@ YOLO model file (yolov8n.pt). Sound effect files for alerts.
 Windows 10 or newer.
 
 ## Hardware Requirements
+### Processor (CPU)
+MINIMUM: Quad-core processor with a clock speed of 2.5 GHz or higher (e.g., Intel Core i5 or AMD Ryzen 5).
+
+RECOMMENDED: Octa-core processor with a clock speed of 3.0 GHz or higher (e.g., Intel Core i7 or AMD Ryzen 7).
+
+### Memory (RAM)
+MINIMUM: At least 8 GB of RAM.
+
+RECOMMENDED: 16 GB of RAM or more to handle multiple video streams and intensive processing tasks.
+
+### Graphics Card (GPU)
+MINIMUM: Integrated GPU supporting OpenGL 3.3 or higher (e.g., Intel HD Graphics 620).
+
+RECOMMENDED: Dedicated GPU with at least 4 GB of VRAM (e.g., NVIDIA GeForce GTX 1660 or AMD Radeon RX 580).
