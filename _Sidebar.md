@@ -5,5 +5,5 @@
 
 ## [Project Summary](Project-Summary)
 * [Purpose](Purpose)
-* [Application Description](Application-Description)
-* [Functional Requirements](Functional-Requirements)
+* [Application Description](application-description)
+* [Functional Requirements](functional-requirements)
