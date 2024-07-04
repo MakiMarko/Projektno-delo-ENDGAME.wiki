@@ -4,6 +4,6 @@
 * [Detailed Description](Home#detailed-description)
 
 ## [Project Summary](Project-Summary)
-* [Purpose](Purpose)
-* [Application Description](application-description)
-* [Functional Requirements](functional-requirements)
+* [Purpose](Project-Summary#Purpose)
+* [Application Description](Project-Summary#application-description)
+* [Functional Requirements](Project-Summary#functional-requirements)
