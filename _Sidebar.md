@@ -20,5 +20,6 @@
 ## [Documentation of Performance](Documentation-of-Performance)
 * [Signals and Pictures](Documentation-of-Performance#Signals-and-Pictures)
 * [Data Capture](Documentation-of-Performance#Data-Capture)
-* [Artificial Intelligence](Documentation-of-Performance#Artificial-Intelligence)
+* [Artificial Intelligence 1](Documentation-of-Performance#Artificial-Intelligence)
+* [Artificial Intelligence 2](Documentation-of-Performance#Artificial-Intelligence)
 * [System Software](Documentation-of-Performance#System-Software)
