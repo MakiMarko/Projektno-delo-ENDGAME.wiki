@@ -9,6 +9,6 @@ The third way of using the system is the detection of motorbike riders, because 
 
 In the case of an accident cyclists and moto riders are in even greater danger than car drivers. The only protection they have is the gear they wear. The fourth way the system can be used is with the front camera, it gives the driver the information that the detected object is in the danger zone so he does not crash into it when accelerating (because the speed of a cyclist is hard to estimate from a driving car). 
 
-The fifth way of usage is mostly for pro cyclists like Primož Roglič and Tadej Pogačar, when they train their team can successfully drive in front of them providing leeward from a safe distance, they can also measure other things with their devices(speed, heartbeat, and so on ).  
+The fifth way of usage is mostly for pro cyclists like Primož Roglič and Tadej Pogačar, when they train their team can successfully drive in front of them providing leeward from a safe distance, they can also measure other things with their devices(speed, heartbeat, etc.).  
 
 ## Steps of execution
