@@ -14,19 +14,17 @@ Welcome to the Cyclist and Motorist Detection System documentation. This applica
 ### 3. Download the YOLO model
 Place the yolov8n.pt model file in the project directory.
 
-### 4. Run the application
+## Usage
+### 1. Run the Application
 `python main.py`
 
-## Usage
-### Run the Application
-
-### Load videos
+### 2. Load videos
 Click "Load Video 1", "Load Video 2", or "Load Video 3" to select and load the video files you want to process.
 
-### Start processing
+### 3. Start processing
 Click the "Start Videos" or the play button to process the loaded videos. The detection results will be displayed with visual markers and status messages.
 
-### Pause/play videos
+### 4. Pause/play videos
 Use the play/pause button to toggle the playback of the videos.
 
 ## Detailed Description
