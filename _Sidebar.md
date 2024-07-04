@@ -7,3 +7,7 @@
 * [Purpose](Project-Summary#Purpose)
 * [Application Description](Project-Summary#application-description)
 * [Functional Requirements](Project-Summary#functional-requirements)
+
+## [Key Use Cases](Key-use-cases)
+
+## [Documentation of Performance](Documentation-of-Performance)
