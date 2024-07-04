@@ -2,6 +2,7 @@
 We have developed a system to detect motorists and cyclists on the road. Using video recordings, the system flags a cyclist or motorcyclist using the YOLO algorithm and alerts drivers to their presence. The system marks the detected objects, displays the overtaking status (side frame), and warns of danger if the object gets too close (front and rear frame).
 
 The student project aimed to create an app that would make it significantly safer for users, particularly car drivers, to overtake cyclists and inform them about the presence of less visible road users, such as motorcyclists and cyclists. The project's objective was to address the common issues and dangers associated with overtaking maneuvers, especially when visibility might be compromised. 
+
 By providing timely and accurate information about nearby road users, the app would enhance drivers' awareness, helping them make better-informed decisions. This increased awareness would reduce the risk of accidents and near-misses, thereby promoting a safer and more harmonious road-sharing environment. Additionally, the app aimed to integrate various detection technologies to ensure reliability and effectiveness in diverse driving conditions. Overall, the project sought to contribute to the broader goal of improving road safety for all users, particularly those who are more vulnerable due to their lower visibility.
 
 # Application Description
