@@ -25,4 +25,4 @@ YOLO model file (yolov8n.pt). Sound effect files for alerts.
 
 ## Key use cases
 ### What the user wants to do 
-The user 
+As said before the user wants to minimize the risk of an accident and enhance road safety. That being said the feature that gives this project    
