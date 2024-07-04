@@ -14,6 +14,5 @@ This task was the upgrade from the previous version of object detection. The mai
 The processed data from the artificial intelligence model needs some sort of platform so in the future, we will be able to send data to microchips and so on. The first step in ensuring this will work was the setup of the MQTT server, this was done by using OpenVPNConnect.
 
 ## System software 2 
-The second task in system software was a bit more challenging. we were given example programs for consumers and clients which were then modified for our needs. After that, we composed all the data by using the Docker desktop. The sensed data was then visible with the Prometheus and Grafana dashboard. 
+The second task in system software was a bit more challenging. we were given example programs for consumers and clients which were then modified for our needs. After that, we composed all the data by using the Docker desktop. The sensed data was then visible with the Prometheus and Grafana dashboard. The matric values we were sending were CPU usage, memory usage, total biker frames, and total cyclist frames.
 
-## Management of joint development
