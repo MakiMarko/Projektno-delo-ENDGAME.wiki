@@ -10,7 +10,10 @@ This was the core of our project. We made a system for recognizing cyclists and 
 ## Artificial intelligence 2
 This task was the upgrade from the previous version of object detection. The main purpose of this task was to get some sort of feedback from the system. we have decided to notify the user with audio signalization when the cyclist or motorbike rider is in the danger zone, furthermore, the status of the detected object(not detected, detected, in danger zone) can be visible under each video (camera angle).   
 
-## System software
+## System software 1 
+The processed data from the artificial intelligence model needs some sort of platform so in the future, we will be able to send data to microchips and so on. The first step in ensuring this will work was the setup of the MQTT server, this was done by using OpenVPNConnect.
 
+## System software 2 
+The second task in system software was a bit more challenging. we were given example programs for consumers and clients which were then modified for our needs. After that, we composed all the data by using the Docker desktop. The sensed data was then visible with the Prometheus and Grafana dashboard. 
 
 ## Management of joint development
