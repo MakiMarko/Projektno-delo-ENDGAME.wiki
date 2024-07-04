@@ -15,6 +15,7 @@ This was the core of our project. We made a system for recognizing cyclists and 
 
 ## Artificial intelligence 2
 This task was the upgrade from the previous version of object detection. The main purpose of this task was to get some sort of feedback from the system. we have decided to notify the user with audio signalization when the cyclist or motorbike rider is in the danger zone, furthermore, the status of the detected object(not detected, detected, in danger zone) can be visible under each video (camera angle).   
+![](https://github.com/MakiMarko/Projektno-delo-ENDGAME/blob/main/Wiki-images/slikica2.png)
 
 
 ## System software 1 
