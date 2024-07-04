@@ -25,4 +25,4 @@ YOLO model file (yolov8n.pt). Sound effect files for alerts.
 
 ## Key use cases
 ### What the user wants to do 
-As said before the user wants to minimize the risk of an accident and enhance road safety. That being said the feature that gives this project    
+As said before the user wants to minimize the risk of an accident and enhance road safety. That being said the feature that gives this project its significance is the side camera detection. It tells the driver in which zone in the side view the detected object is. So one way the user can use this is when passing a cyclist, the system returns information that the cyclist has been passed successfully. The second way of using the system is actually the reverse of the first one. For example, let's say that the driver has passed a group of cyclists, encountered road work, and is forced to stop, the cyclists catch up to him right at the time that he wants to continue his journey. The system tells him when all cyclists have passed him.          
